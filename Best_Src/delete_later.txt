@@ -1,0 +1,2 @@
+This is a stub txt so that the folder commits to Github
+Delete this later and replace with ipynbs containing the best run from each src experiment
