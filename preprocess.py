@@ -3,7 +3,7 @@
 # labels.csv is made once with make_labels() in Data/data_util.ipynb.
 # Then in another notebook (e.g. in Src/):
 #   import sys
-#   sys.path.append('../Data')
+#   sys.path.append('..')
 #   from preprocess import get_dataloaders
 #   loaders = get_dataloaders('../Data/Data_set', '../Data/labels.csv', task='binary')
 #   for x, y in loaders['train']:
@@ -18,7 +18,7 @@ import torchvision.transforms as transforms
 IMG_SIZE = 224
 SPLITS = (0.8, 0.1, 0.1)  # train, val, test
 
-# ImageNet mean and std, since we plan to fine-tune pretrained models
+# ImageNet mean and std, for fine-tuning pretrained models
 MEAN = [0.485, 0.456, 0.406]
 STD = [0.229, 0.224, 0.225]
 
@@ -27,13 +27,13 @@ def get_generators(data_root):
   return sorted([d.name for d in Path(data_root).iterdir() if d.is_dir()])
 
 
-# ---------------- Labels ----------------
+# ------ Labels ------
 
 def make_labels(data_root, out_csv, seed=0):
   # Write one row per image: path, generator, is_ai, class_id, split
   # is_ai is 1 for AI and 0 for Real (binary task)
-  # class_id is 0 for Real and 1..N for the generators in alphabetical order (multiclass task)
-  # Paths are saved relative to data_root so the same csv works locally and on Colab
+  # class_id is 0 for Real and 1..N for the generators in alphabetical order (multi-class task)
+  # Paths are saved relative to data_root
   data_root = Path(data_root)
   generators = get_generators(data_root)
   rng = random.Random(seed)
@@ -71,7 +71,7 @@ def read_labels(csv_path):
   return rows
 
 
-# ---------------- Dataset and loaders ----------------
+# ------ Dataset and loaders ------
 
 def get_transform(train=False):
   # Image -> tensor. Resize the short side to IMG_SIZE, crop to IMG_SIZE x IMG_SIZE
@@ -87,7 +87,7 @@ def get_transform(train=False):
 
 class GenImageDataset(Dataset):
   # task = 'binary' gives is_ai as the label, task = 'multiclass' gives class_id
-  # degrade is an optional function (PIL image -> PIL image) for the robustness
+  # degrade is an optional function for the robustness
   # experiment, e.g. blur or extra JPEG compression. It is applied before the transform.
   def __init__(self, data_root, rows, task='binary', train=False, degrade=None):
     self.data_root = Path(data_root)
@@ -112,12 +112,13 @@ class GenImageDataset(Dataset):
     return x, y
 
 
-def get_dataloaders(data_root, csv_path, task='binary', batch_size=64, num_workers=2,
-                    exclude=None, degrade=None, seed=0):
+def get_dataloaders(data_root, csv_path, task='binary', batch_size=64, num_workers=2, exclude=None, degrade=None, seed=0):
   # Returns a dict with 'train', 'val' and 'test' DataLoaders.
-  # exclude: list of generators to leave out of train and val (for the generalization
-  #   experiment). The test set keeps every generator, so you can check the left-out one.
-  # degrade: only applied to the test set (for the robustness experiment).
+  # exclude: 
+  #   List of generators to leave out of train and val (this is a knob for the generalization experiment). 
+  #   The test set keeps every generator.
+  # degrade: 
+  #   Only applied to the test set (this is a knob for the robustness experiment).
   rows = read_labels(csv_path)
 
   # For multiclass there are 8x more Real images than images of any one generator,
@@ -132,8 +133,7 @@ def get_dataloaders(data_root, csv_path, task='binary', batch_size=64, num_worke
     split_rows = [r for r in rows if r['split'] == split]
     if exclude is not None and split != 'test':
       split_rows = [r for r in split_rows if r['generator'] not in exclude]
-    ds = GenImageDataset(data_root, split_rows, task,
-                         train=(split == 'train'),
+    ds = GenImageDataset(data_root, split_rows, task, train=(split == 'train'),
                          degrade=degrade if split == 'test' else None)
     loaders[split] = DataLoader(ds, batch_size=batch_size, shuffle=(split == 'train'),
                                 num_workers=num_workers)

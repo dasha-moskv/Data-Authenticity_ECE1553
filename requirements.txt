@@ -1,6 +1,7 @@
 # Notebook dependencies (Python 3.11)
 numpy
 matplotlib
+tqdm
 ipykernel
 notebook
 gdown>=5.2,<6
