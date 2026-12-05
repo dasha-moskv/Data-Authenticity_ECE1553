@@ -12,6 +12,7 @@
 
 import numpy as np
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 # Colors for the train and val curves (wow I did not know vscode would color the hex codes in the editor!)
 TRAIN_COLOR = '#2a78d6'
@@ -22,11 +23,21 @@ MEAN = np.array([0.485, 0.456, 0.406])
 STD = np.array([0.229, 0.224, 0.225])
 
 
-def plot_history(history, title=None):
+def finish_plot(fig, save_path=None):
+  if save_path is not None:
+    save_path = Path(save_path)
+    save_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(save_path, dpi=160, bbox_inches='tight')
+  plt.show()
+  return fig if save_path is not None else None
+
+
+def plot_history(history, title=None, save_path=None, best_epoch=None):
   # Loss and accuracy per epoch, for train and val, side by side.
-  # The dashed line marks the best epoch (lowest val loss), which is the model train() keeps.
+  # Pass the selected epoch when early stopping uses a minimum improvement threshold.
   epochs = np.arange(1, len(history['train_loss']) + 1)
-  best_epoch = epochs[np.argmin(history['val_loss'])]
+  if best_epoch is None:
+    best_epoch = epochs[np.argmin(history['val_loss'])]
 
   fig, axes = plt.subplots(1, 2, figsize=(11, 4))
   for ax, metric in zip(axes, ['loss', 'acc']):
@@ -44,10 +55,10 @@ def plot_history(history, title=None):
   if title is not None:
     fig.suptitle(title)
   plt.tight_layout()
-  plt.show()
+  return finish_plot(fig, save_path)
 
 
-def plot_accuracy_by_generator(results, title='Accuracy by generator'):
+def plot_accuracy_by_generator(results, title='Accuracy by generator', save_path=None):
   # Horizontal bar per generator, from the dict that accuracy_by_generator() returns.
   # The dashed line at 0.5 is what you get by guessing on the binary task.
   names = list(results.keys())
@@ -63,10 +74,10 @@ def plot_accuracy_by_generator(results, title='Accuracy by generator'):
   ax.set_title(title)
   ax.grid(axis='x', alpha=0.3)
   plt.tight_layout()
-  plt.show()
+  return finish_plot(fig, save_path)
 
 
-def plot_confusion_matrix(preds, labels, class_names, normalize=True, title='Confusion matrix'):
+def plot_confusion_matrix(preds, labels, class_names, normalize=True, title='Confusion matrix', save_path=None):
   # Rows are the true class, columns are the predicted class.
   # With normalize=True each row adds up to 1, so the diagonal is the accuracy for that class.
   preds = np.asarray(preds)
@@ -99,10 +110,10 @@ def plot_confusion_matrix(preds, labels, class_names, normalize=True, title='Con
   ax.set_ylabel('true')
   ax.set_title(title)
   plt.tight_layout()
-  plt.show()
+  return finish_plot(fig, save_path)
 
 
-def show_images(x, y, preds=None, class_names=('Real', 'AI'), n=16):
+def show_images(x, y, preds=None, class_names=('Real', 'AI'), n=16, title=None, save_path=None):
   # Show the first n images of a batch (B) with their labels.
   # x is a batch of normalized tensors (B, 3, H, W), y the true labels.
   # If preds is given, wrong predictions say what the model guessed, e.g. 'Real (pred AI)'.
@@ -120,9 +131,11 @@ def show_images(x, y, preds=None, class_names=('Real', 'AI'), n=16):
     img = np.clip(img * STD + MEAN, 0, 1) # undo the normalization
     ax.imshow(img)
 
-    title = class_names[int(y[i])]
+    image_title = class_names[int(y[i])]
     if preds is not None and int(preds[i]) != int(y[i]):
-      title += ' (pred ' + class_names[int(preds[i])] + ')'
-    ax.set_title(title, fontsize=8)
+      image_title += ' (pred ' + class_names[int(preds[i])] + ')'
+    ax.set_title(image_title, fontsize=8)
+  if title is not None:
+    fig.suptitle(title)
   plt.tight_layout()
-  plt.show()
+  return finish_plot(fig, save_path)
