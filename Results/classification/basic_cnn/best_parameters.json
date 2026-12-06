@@ -1,0 +1,16 @@
+{
+  "model_name": "basic_cnn",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 3,
+    "epsilon": 0.0005
+  },
+  "validation_loss": 0.48827957902797514,
+  "validation_accuracy": 0.796432552954292,
+  "best_epoch": 20,
+  "trial_id": "5d182fd75575",
+  "checkpoint": "trials/5d182fd75575/best_weights.pt",
+  "completed_trials": 15,
+  "planned_trials": 36
+}
