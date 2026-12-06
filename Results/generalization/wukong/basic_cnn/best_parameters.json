@@ -2,16 +2,16 @@
   "model_name": "basic_cnn",
   "parameters": {
     "batch_size": 32,
-    "learning_rate": 0.0003,
+    "learning_rate": 0.001,
     "patience": 3,
-    "epsilon": 0.0005
+    "epsilon": 0.0001
   },
   "held_out_generator": "wukong",
-  "validation_loss": 0.11284404670859555,
-  "validation_accuracy": 0.9565714285714285,
-  "best_epoch": 18,
-  "trial_id": "0753a7e04cd1",
-  "checkpoint": "trials/0753a7e04cd1/best_weights.pt",
-  "completed_trials": 12,
+  "validation_loss": 0.0876429300796174,
+  "validation_accuracy": 0.9674285714285714,
+  "best_epoch": 17,
+  "trial_id": "35f75dcebe24",
+  "checkpoint": "trials/35f75dcebe24/best_weights.pt",
+  "completed_trials": 28,
   "planned_trials": 36
 }
