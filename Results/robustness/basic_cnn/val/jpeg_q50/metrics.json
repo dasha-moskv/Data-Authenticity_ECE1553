@@ -1,0 +1,61 @@
+{
+  "num_images": 16000,
+  "loss": 2.4968322945535184,
+  "nine_class_accuracy": 0.6552500128746033,
+  "macro_recall": 0.4824861130780644,
+  "class_recall": {
+    "Real": 0.8773750066757202,
+    "ADM": 0.47600001096725464,
+    "BigGAN": 0.9570000171661377,
+    "Midjorney": 0.8309999704360962,
+    "VQDM": 0.08500000089406967,
+    "glide": 0.0,
+    "stable_diffusion_v_1_4": 0.37299999594688416,
+    "stable_diffusion_v_1_5": 0.18400000035762787,
+    "wukong": 0.5590000152587891
+  },
+  "generator_identification_accuracy": 0.43312498927116394,
+  "binary_detection_accuracy": 0.750124990940094,
+  "ai_recall": 0.6228749752044678,
+  "real_recall": 0.8773750066757202,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.6784999966621399,
+    "BigGAN": 0.9200000166893005,
+    "Midjorney": 0.8805000185966492,
+    "VQDM": 0.4925000071525574,
+    "glide": 0.453000009059906,
+    "stable_diffusion_v_1_4": 0.8615000247955322,
+    "stable_diffusion_v_1_5": 0.8529999852180481,
+    "wukong": 0.8619999885559082
+  },
+  "model_name": "basic_cnn",
+  "split": "val",
+  "family": "jpeg",
+  "severity": 50,
+  "label": "JPEG Q=50",
+  "parameters": {
+    "quality": 50
+  },
+  "condition": "jpeg_q50",
+  "selected_trial": "4bc86b72ebfb",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 6,
+    "epsilon": 0.0005
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "a1d6ccf8ae45973126d22795df50f8b45130e792db87a99a77f00f75a2c83f79",
+  "evaluation_id": "676c548d67e4",
+  "elapsed_seconds": 31.3
+}

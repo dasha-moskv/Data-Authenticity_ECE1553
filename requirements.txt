@@ -1,4 +1,4 @@
-# Notebook dependencies (Python 3.11)
+# Notebook dependencies (Python 3.11 or higher)
 numpy
 matplotlib
 tqdm

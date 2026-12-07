@@ -1,0 +1,67 @@
+{
+  "model_name": "basic_cnn",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 6,
+    "epsilon": 0.0005
+  },
+  "caption": "basic_cnn | Experiment 1 trial=4bc86b72ebfb\nbatch size=32, learning rate=0.001, patience=6, epsilon=0.0005",
+  "selected_trial": "4bc86b72ebfb",
+  "evaluations": {
+    "test": {
+      "clean": "09325fab8aab",
+      "jpeg_q90": "bfe23bfbba18",
+      "jpeg_q70": "8c30111273dc",
+      "jpeg_q50": "0ee51a00ac13",
+      "jpeg_q30": "0796f5091975",
+      "resize_0.75": "7fd1bf9b487e",
+      "resize_0.5": "ec08e964b68c",
+      "resize_0.25": "b70b7ccf05e8",
+      "noise_s5": "5a15e9c5f409",
+      "noise_s15": "f9ac1861acaa",
+      "noise_s30": "bb268da97599",
+      "combined": "ae1c0a3cae93"
+    },
+    "val": {
+      "clean": "82284ca9df9b",
+      "jpeg_q90": "764642947728",
+      "jpeg_q70": "0696c0cdecfc",
+      "jpeg_q50": "676c548d67e4",
+      "jpeg_q30": "fc1289b51cfe",
+      "resize_0.75": "97996ddb914e",
+      "resize_0.5": "f81ccb7623a3",
+      "resize_0.25": "82d4b56fca9c",
+      "noise_s5": "bb1fcb49882e",
+      "noise_s15": "df3da550fa03",
+      "noise_s30": "9621003ec7c9",
+      "combined": "891747f6ec19"
+    },
+    "train": {
+      "clean": "c404d1eff81b",
+      "jpeg_q90": "878dca36be56",
+      "jpeg_q70": "700c7ce4b436",
+      "jpeg_q50": "ea32589d4bb9",
+      "jpeg_q30": "2a5488d125ee",
+      "resize_0.75": "be50b07245ba",
+      "resize_0.5": "f36cd41b6975",
+      "resize_0.25": "f1df9e3bc36b",
+      "noise_s5": "51131b78af80",
+      "noise_s15": "b476e3d509ad",
+      "noise_s30": "848283e3f913",
+      "combined": "5ee67394624e"
+    }
+  },
+  "worst_condition": "resize_0.25",
+  "plot_code_hash": "6ff4362d6990c7bf72bb43a3ef72396389366e08b39e13337b468a0b20b7ed1f",
+  "files": [
+    "degradation_curves_9class.png",
+    "degradation_curves_binary.png",
+    "degradation_curves_ai_recall.png",
+    "generator_heatmap_test.png",
+    "confusion_matrix_clean_9class.png",
+    "confusion_matrix_clean_binary.png",
+    "confusion_matrix_worst_9class.png",
+    "confusion_matrix_worst_binary.png"
+  ]
+}

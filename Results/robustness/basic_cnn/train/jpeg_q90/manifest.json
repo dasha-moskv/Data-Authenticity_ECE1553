@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "model_name": "basic_cnn",
+  "split": "train",
+  "selected_trial": "4bc86b72ebfb",
+  "checkpoint_hash": "a1d6ccf8ae45973126d22795df50f8b45130e792db87a99a77f00f75a2c83f79",
+  "model_source_hash": "081ac72b0e439c965f5353bafad49161de8e1d35e4d157724c48ab7247c62d70",
+  "architecture": "basic_cnn(\n  (convolutional_layer_1): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1))\n  (convolutional_layer_2): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))\n  (pooling_layer_3): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (convolutional_layer_4): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1))\n  (convolutional_layer_5): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1))\n  (pooling_layer_6): Sequential(\n    (0): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n    (1): AdaptiveAvgPool2d(output_size=(5, 5))\n  )\n  (fully_connected_layer_7): Linear(in_features=1600, out_features=128, bias=True)\n  (fully_connected_layer_8): Linear(in_features=128, out_features=9, bias=True)\n  (relu): ReLU()\n)",
+  "pipeline_hash": "f4b05a6c5492c4183e6204fcc038e221cb7ce3c54d410d86d1832e9d7f70d676",
+  "evaluation_code_hash": "be8d6dd0edacdcb4d0c6834f9c91bfec3ddf86c9e051f25a80b7e118c3e35965",
+  "input_size": 224,
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "rows_hash": "ce39f3b77cec2d40dcd71af7930338d6096ec4559d4eea2948ff3d06292ec297",
+  "files_hash": "e30acdfa9b5ac0aa0d5ea31d6269be331b69d3088c7ab3f29999adf763c6d08f",
+  "transform": "Compose(\n    Resize(size=224, interpolation=bilinear, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+  "condition": {
+    "name": "jpeg_q90",
+    "family": "jpeg",
+    "severity": 90,
+    "label": "JPEG Q=90",
+    "parameters": {
+      "quality": 90
+    }
+  },
+  "seed": 0,
+  "batch_size": 32
+}

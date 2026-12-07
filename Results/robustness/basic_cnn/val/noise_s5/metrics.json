@@ -1,0 +1,62 @@
+{
+  "num_images": 16000,
+  "loss": 0.7843471050657772,
+  "nine_class_accuracy": 0.7667499780654907,
+  "macro_recall": 0.6369583366645707,
+  "class_recall": {
+    "Real": 0.9336249828338623,
+    "ADM": 0.9589999914169312,
+    "BigGAN": 0.9990000128746033,
+    "Midjorney": 0.6330000162124634,
+    "VQDM": 0.7620000243186951,
+    "glide": 0.08500000089406967,
+    "stable_diffusion_v_1_4": 0.43700000643730164,
+    "stable_diffusion_v_1_5": 0.289000004529953,
+    "wukong": 0.6349999904632568
+  },
+  "generator_identification_accuracy": 0.5998749732971191,
+  "binary_detection_accuracy": 0.8610000014305115,
+  "ai_recall": 0.7883750200271606,
+  "real_recall": 0.9336249828338623,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.9509999752044678,
+    "BigGAN": 0.9620000123977661,
+    "Midjorney": 0.8410000205039978,
+    "VQDM": 0.8659999966621399,
+    "glide": 0.5394999980926514,
+    "stable_diffusion_v_1_4": 0.902999997138977,
+    "stable_diffusion_v_1_5": 0.8995000123977661,
+    "wukong": 0.9259999990463257
+  },
+  "model_name": "basic_cnn",
+  "split": "val",
+  "family": "noise",
+  "severity": 5,
+  "label": "Noise sigma=5",
+  "parameters": {
+    "sigma": 5,
+    "seed": 0
+  },
+  "condition": "noise_s5",
+  "selected_trial": "4bc86b72ebfb",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 6,
+    "epsilon": 0.0005
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "a1d6ccf8ae45973126d22795df50f8b45130e792db87a99a77f00f75a2c83f79",
+  "evaluation_id": "bb1fcb49882e",
+  "elapsed_seconds": 69.6
+}

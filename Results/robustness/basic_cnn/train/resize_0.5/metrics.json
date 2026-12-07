@@ -1,0 +1,61 @@
+{
+  "num_images": 128000,
+  "loss": 5.764492579461657,
+  "nine_class_accuracy": 0.22650781273841858,
+  "macro_recall": 0.3568159726483928,
+  "class_recall": {
+    "Real": 0.05896874889731407,
+    "ADM": 0.0001250000059371814,
+    "BigGAN": 0.8755000233650208,
+    "Midjorney": 0.8983749747276306,
+    "VQDM": 0.20999999344348907,
+    "glide": 0.9816250205039978,
+    "stable_diffusion_v_1_4": 0.020749999210238457,
+    "stable_diffusion_v_1_5": 0.0794999971985817,
+    "wukong": 0.08649999648332596
+  },
+  "generator_identification_accuracy": 0.3940468728542328,
+  "binary_detection_accuracy": 0.5210312604904175,
+  "ai_recall": 0.9830937385559082,
+  "real_recall": 0.05896874889731407,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.5291875004768372,
+    "BigGAN": 0.4882499873638153,
+    "Midjorney": 0.5226874947547913,
+    "VQDM": 0.5299999713897705,
+    "glide": 0.5304999947547913,
+    "stable_diffusion_v_1_4": 0.5226874947547913,
+    "stable_diffusion_v_1_5": 0.5222499966621399,
+    "wukong": 0.5226874947547913
+  },
+  "model_name": "basic_cnn",
+  "split": "train",
+  "family": "resize",
+  "severity": 0.5,
+  "label": "Resize 0.5x",
+  "parameters": {
+    "scale": 0.5
+  },
+  "condition": "resize_0.5",
+  "selected_trial": "4bc86b72ebfb",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 6,
+    "epsilon": 0.0005
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "a1d6ccf8ae45973126d22795df50f8b45130e792db87a99a77f00f75a2c83f79",
+  "evaluation_id": "f36cd41b6975",
+  "elapsed_seconds": 214.3
+}
