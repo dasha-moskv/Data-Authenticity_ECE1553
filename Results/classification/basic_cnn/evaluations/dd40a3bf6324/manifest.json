@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_name": "basic_cnn",
+  "trial_id": "4bc86b72ebfb",
+  "checkpoint_hash": "a1d6ccf8ae45973126d22795df50f8b45130e792db87a99a77f00f75a2c83f79",
+  "model_source_hash": "081ac72b0e439c965f5353bafad49161de8e1d35e4d157724c48ab7247c62d70",
+  "pipeline_hash": "c430a7e8ca0552f91ede6a31424b8ddd1c067f66a790349471ae5bcc299aae61",
+  "input_size": 224,
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "test_rows_hash": "d97bb8f59d43521bf18830510024318b48e1c148e75bbac2108cbdab8b24806e",
+  "test_transform": "Compose(\n    Resize(size=224, interpolation=bilinear, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+  "evaluation_code_hash": "21201ea5fd3517570ffce4e553d7ab579791cc3749290ea7bec50aec0b56747e"
+}
