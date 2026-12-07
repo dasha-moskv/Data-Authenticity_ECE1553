@@ -1,0 +1,2 @@
+model,batch_size,learning_rate,patience,epsilon,validation_loss,validation_accuracy,test_loss,nine_class_accuracy,macro_recall,generator_identification_accuracy,binary_detection_accuracy
+basic_cnn,32,0.001,6,0.0005,0.48827957902797514,0.796432552954292,0.4679815105667958,0.819,0.7900277740425534,0.7817500233650208,0.9161249995231628

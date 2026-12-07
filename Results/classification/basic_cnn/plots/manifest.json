@@ -1,0 +1,15 @@
+{
+  "model_name": "basic_cnn",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 6,
+    "epsilon": 0.0005
+  },
+  "caption": "basic_cnn | batch size=32, learning rate=0.001, patience=6, epsilon=0.0005",
+  "trial_id": "4bc86b72ebfb",
+  "evaluation_id": "dd40a3bf6324",
+  "history_hash": "8721f5d69479548065c8c1e2cb6c56a6642fc81bec73d30f1cc2e16d99a67b4b",
+  "best_epoch": 20,
+  "plot_code_hash": "dc0af14a99a1c5e7492924fa895d48a669250190be6160cb4cd6dd0dd2fe4c20"
+}

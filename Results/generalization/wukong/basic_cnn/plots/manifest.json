@@ -1,0 +1,16 @@
+{
+  "model_name": "basic_cnn",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 3,
+    "epsilon": 0.0001
+  },
+  "caption": "basic_cnn | held out=wukong\nbatch size=32, learning rate=0.001, patience=3, epsilon=0.0001",
+  "held_out_generator": "wukong",
+  "trial_id": "35f75dcebe24",
+  "evaluation_id": "208a00480928",
+  "history_hash": "88a67ab1cf6b3572eb29d9d77c52bd96d77225e90e3e5d02d40646b743058ab3",
+  "best_epoch": 17,
+  "plot_code_hash": "0ddbc5304b5b94b7760b68ed8683223f2a13ed1fda5dbbb88bfb73c41651ebb3"
+}

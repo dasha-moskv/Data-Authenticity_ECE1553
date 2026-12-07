@@ -1,0 +1,2 @@
+model,held_out_generator,batch_size,learning_rate,patience,epsilon,validation_loss,validation_accuracy,best_epoch,trial_id
+basic_cnn,wukong,32,0.001,3,0.0001,0.0876429300796174,0.9674285714285714,17,35f75dcebe24
