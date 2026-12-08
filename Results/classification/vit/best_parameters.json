@@ -1,0 +1,16 @@
+{
+  "model_name": "vit",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "validation_loss": 0.8048557791609728,
+  "validation_accuracy": 0.6707915273132664,
+  "best_epoch": 20,
+  "trial_id": "271810ebcb1c",
+  "checkpoint": "trials/271810ebcb1c/best_weights.pt",
+  "completed_trials": 20,
+  "planned_trials": 36
+}

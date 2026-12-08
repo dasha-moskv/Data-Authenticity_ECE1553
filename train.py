@@ -28,38 +28,45 @@ def compute_loss(loss_fn, outputs, y):
 def train_one_epoch(model, loader, loss_fn, optimizer, device):
   # One pass over the training set. Returns the average loss and the accuracy.
   model.train()
-  total_loss, correct, n = 0.0, 0, 0
+  # Keep metrics on the device: .item() would make the CPU wait for CUDA.
+  total_loss = torch.zeros((), device=device, dtype=torch.float64)
+  correct = torch.zeros((), device=device, dtype=torch.int64)
+  n = 0
 
   bar = tqdm(loader, desc='train', leave=False)
-  for x, y in bar:
-    x, y = x.to(device), y.to(device)
+  for batch_index, (x, y) in enumerate(bar, start=1):
+    x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
     optimizer.zero_grad()
     outputs = model(x)
     loss = compute_loss(loss_fn, outputs, y)
     loss.backward()
     optimizer.step()
 
-    total_loss = total_loss + loss.item() * x.size(0)
-    correct = correct + (get_preds(outputs) == y).sum().item()
+    total_loss.add_(loss.detach().to(torch.float64) * x.size(0))
+    correct.add_((get_preds(outputs.detach()) == y).sum())
     n = n + x.size(0)
-    bar.set_postfix(loss=f'{total_loss / n:.4f}', acc=f'{correct / n:.4f}')
-  return total_loss / n, correct / n
+    # Refresh live metrics occasionally instead of synchronizing every batch.
+    if batch_index % 50 == 0:
+      bar.set_postfix(loss=f'{total_loss.item() / n:.4f}', acc=f'{correct.item() / n:.4f}')
+  return total_loss.item() / n, correct.item() / n
 
 
 def evaluate(model, loader, loss_fn, device):
   # Average loss and accuracy on a validation or test set (no training)
   model.eval()
-  total_loss, correct, n = 0.0, 0, 0
+  total_loss = torch.zeros((), device=device, dtype=torch.float64)
+  correct = torch.zeros((), device=device, dtype=torch.int64)
+  n = 0
   
   with torch.no_grad():
     for x, y in tqdm(loader, desc='eval', leave=False):
-      x, y = x.to(device), y.to(device)
+      x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
       outputs = model(x)
       loss = compute_loss(loss_fn, outputs, y)
-      total_loss = total_loss + loss.item() * x.size(0)
-      correct = correct + (get_preds(outputs) == y).sum().item()
+      total_loss.add_(loss.to(torch.float64) * x.size(0))
+      correct.add_((get_preds(outputs) == y).sum())
       n = n + x.size(0)
-  return total_loss / n, correct / n
+  return total_loss.item() / n, correct.item() / n
 
 
 def train(model, train_loader, val_loader, loss_fn, optimizer, device, num_epochs=20, patience=3, epsilon=1e-3, scheduler=None, save_path=None):
@@ -112,7 +119,7 @@ def predict(model, loader, device):
 
   with torch.no_grad():
     for x, y in tqdm(loader, desc='predict', leave=False):
-      outputs = model(x.to(device))
+      outputs = model(x.to(device, non_blocking=True))
       all_preds.append(get_preds(outputs).cpu())
       all_labels.append(y)
 
