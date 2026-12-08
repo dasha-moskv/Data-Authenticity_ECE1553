@@ -1,0 +1,57 @@
+{
+  "ADM": {
+    "accuracy": 0.5475,
+    "ai_recall": 0.243,
+    "real_recall": 0.852
+  },
+  "BigGAN": {
+    "accuracy": 0.5605,
+    "ai_recall": 0.278,
+    "real_recall": 0.843
+  },
+  "Midjorney": {
+    "accuracy": 0.5985,
+    "ai_recall": 0.352,
+    "real_recall": 0.845
+  },
+  "VQDM": {
+    "accuracy": 0.554,
+    "ai_recall": 0.275,
+    "real_recall": 0.833
+  },
+  "glide": {
+    "accuracy": 0.662,
+    "ai_recall": 0.486,
+    "real_recall": 0.838
+  },
+  "stable_diffusion_v_1_4": {
+    "accuracy": 0.9085,
+    "ai_recall": 0.953,
+    "real_recall": 0.864
+  },
+  "stable_diffusion_v_1_5": {
+    "accuracy": 0.895,
+    "ai_recall": 0.965,
+    "real_recall": 0.825
+  },
+  "wukong": {
+    "accuracy": 0.8705,
+    "ai_recall": 0.892,
+    "real_recall": 0.849
+  },
+  "seen (mean)": {
+    "accuracy": 0.9085,
+    "ai_recall": 0.953,
+    "real_recall": 0.864
+  },
+  "unseen (mean)": {
+    "accuracy": 0.6697142857142857,
+    "ai_recall": 0.4987142857142857,
+    "real_recall": 0.8407142857142857
+  },
+  "all": {
+    "accuracy": 0.6995625,
+    "ai_recall": 0.5555,
+    "real_recall": 0.843625
+  }
+}
