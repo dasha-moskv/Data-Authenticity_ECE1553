@@ -1,0 +1,15 @@
+{
+  "model_name": "vit",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "caption": "vit | batch size=32, learning rate=0.0003, patience=3, epsilon=0.001",
+  "trial_id": "271810ebcb1c",
+  "evaluation_id": "3f189bc36f97",
+  "history_hash": "8f4e8de28756ae57811866c4b16b5e471bcf7590ceac87e3292690464b14d0ac",
+  "best_epoch": 20,
+  "plot_code_hash": "dc0af14a99a1c5e7492924fa895d48a669250190be6160cb4cd6dd0dd2fe4c20"
+}

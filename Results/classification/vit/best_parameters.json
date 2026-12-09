@@ -11,6 +11,6 @@
   "best_epoch": 20,
   "trial_id": "271810ebcb1c",
   "checkpoint": "trials/271810ebcb1c/best_weights.pt",
-  "completed_trials": 20,
+  "completed_trials": 36,
   "planned_trials": 36
 }
