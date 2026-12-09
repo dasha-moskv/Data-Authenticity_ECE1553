@@ -1,0 +1,61 @@
+{
+  "num_images": 16000,
+  "loss": 0.9675229802752728,
+  "nine_class_accuracy": 0.6144375205039978,
+  "macro_recall": 0.6565833224190606,
+  "class_recall": {
+    "Real": 0.5602499842643738,
+    "ADM": 0.9909999966621399,
+    "BigGAN": 0.8679999709129333,
+    "Midjorney": 0.6919999718666077,
+    "VQDM": 0.6949999928474426,
+    "glide": 0.8389999866485596,
+    "stable_diffusion_v_1_4": 0.4189999997615814,
+    "stable_diffusion_v_1_5": 0.35100001096725464,
+    "wukong": 0.49399998784065247
+  },
+  "generator_identification_accuracy": 0.668624997138977,
+  "binary_detection_accuracy": 0.7484375238418579,
+  "ai_recall": 0.9366250038146973,
+  "real_recall": 0.5602499842643738,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.784500002861023,
+    "BigGAN": 0.7699999809265137,
+    "Midjorney": 0.6934999823570251,
+    "VQDM": 0.7005000114440918,
+    "glide": 0.7720000147819519,
+    "stable_diffusion_v_1_4": 0.7570000290870667,
+    "stable_diffusion_v_1_5": 0.7494999766349792,
+    "wukong": 0.7605000138282776
+  },
+  "model_name": "vit",
+  "split": "test",
+  "family": "jpeg",
+  "severity": 90,
+  "label": "JPEG Q=90",
+  "parameters": {
+    "quality": 90
+  },
+  "condition": "jpeg_q90",
+  "selected_trial": "271810ebcb1c",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
+  "evaluation_id": "2be05fd0dea0",
+  "elapsed_seconds": 34.2
+}

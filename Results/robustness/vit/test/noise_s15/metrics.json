@@ -1,0 +1,62 @@
+{
+  "num_images": 16000,
+  "loss": 1.4404152835598216,
+  "nine_class_accuracy": 0.5860000252723694,
+  "macro_recall": 0.5004444354110293,
+  "class_recall": {
+    "Real": 0.6959999799728394,
+    "ADM": 0.9819999933242798,
+    "BigGAN": 0.3319999873638153,
+    "Midjorney": 0.4959999918937683,
+    "VQDM": 0.7429999709129333,
+    "glide": 0.050999999046325684,
+    "stable_diffusion_v_1_4": 0.46299999952316284,
+    "stable_diffusion_v_1_5": 0.3050000071525574,
+    "wukong": 0.4359999895095825
+  },
+  "generator_identification_accuracy": 0.47600001096725464,
+  "binary_detection_accuracy": 0.7518125176429749,
+  "ai_recall": 0.8076249957084656,
+  "real_recall": 0.6959999799728394,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.843999981880188,
+    "BigGAN": 0.699999988079071,
+    "Midjorney": 0.6949999928474426,
+    "VQDM": 0.7440000176429749,
+    "glide": 0.5899999737739563,
+    "stable_diffusion_v_1_4": 0.8144999742507935,
+    "stable_diffusion_v_1_5": 0.8034999966621399,
+    "wukong": 0.8234999775886536
+  },
+  "model_name": "vit",
+  "split": "test",
+  "family": "noise",
+  "severity": 15,
+  "label": "Noise sigma=15",
+  "parameters": {
+    "sigma": 15,
+    "seed": 0
+  },
+  "condition": "noise_s15",
+  "selected_trial": "271810ebcb1c",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
+  "evaluation_id": "fd5d9b6f9128",
+  "elapsed_seconds": 57.7
+}

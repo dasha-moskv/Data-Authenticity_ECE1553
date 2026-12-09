@@ -1,0 +1,59 @@
+{
+  "num_images": 128000,
+  "loss": 0.8940016780663064,
+  "nine_class_accuracy": 0.6468828320503235,
+  "macro_recall": 0.7088680664698283,
+  "class_recall": {
+    "Real": 0.567187488079071,
+    "ADM": 0.9980000257492065,
+    "BigGAN": 0.9232500195503235,
+    "Midjorney": 0.7580000162124634,
+    "VQDM": 0.7736250162124634,
+    "glide": 0.9198750257492065,
+    "stable_diffusion_v_1_4": 0.48487499356269836,
+    "stable_diffusion_v_1_5": 0.3936249911785126,
+    "wukong": 0.5613750219345093
+  },
+  "generator_identification_accuracy": 0.7265781164169312,
+  "binary_detection_accuracy": 0.7602968811988831,
+  "ai_recall": 0.9534062743186951,
+  "real_recall": 0.567187488079071,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.7820624709129333,
+    "BigGAN": 0.785812497138977,
+    "Midjorney": 0.7164375185966492,
+    "VQDM": 0.7436875104904175,
+    "glide": 0.7721250057220459,
+    "stable_diffusion_v_1_4": 0.7559999823570251,
+    "stable_diffusion_v_1_5": 0.7603750228881836,
+    "wukong": 0.765874981880188
+  },
+  "model_name": "vit",
+  "split": "train",
+  "family": "clean",
+  "severity": 0,
+  "label": "Clean",
+  "parameters": {},
+  "condition": "clean",
+  "selected_trial": "271810ebcb1c",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
+  "evaluation_id": "fdc4e3630526",
+  "elapsed_seconds": 97.0
+}

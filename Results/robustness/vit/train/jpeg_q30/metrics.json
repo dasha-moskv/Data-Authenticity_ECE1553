@@ -1,0 +1,61 @@
+{
+  "num_images": 128000,
+  "loss": 1.0294549035313902,
+  "nine_class_accuracy": 0.5987187623977661,
+  "macro_recall": 0.6375225716167026,
+  "class_recall": {
+    "Real": 0.548828125,
+    "ADM": 0.9933750033378601,
+    "BigGAN": 0.6987500190734863,
+    "Midjorney": 0.7195000052452087,
+    "VQDM": 0.7300000190734863,
+    "glide": 0.6272500157356262,
+    "stable_diffusion_v_1_4": 0.47699999809265137,
+    "stable_diffusion_v_1_5": 0.3932499885559082,
+    "wukong": 0.5497499704360962
+  },
+  "generator_identification_accuracy": 0.6486093997955322,
+  "binary_detection_accuracy": 0.7459375262260437,
+  "ai_recall": 0.9430468678474426,
+  "real_recall": 0.548828125,
+  "binary_accuracy_by_generator": {
+    "ADM": 0.7713124752044678,
+    "BigGAN": 0.773312509059906,
+    "Midjorney": 0.6935625076293945,
+    "VQDM": 0.7266250252723694,
+    "glide": 0.7521250247955322,
+    "stable_diffusion_v_1_4": 0.7458124756813049,
+    "stable_diffusion_v_1_5": 0.750249981880188,
+    "wukong": 0.7544999718666077
+  },
+  "model_name": "vit",
+  "split": "train",
+  "family": "jpeg",
+  "severity": 30,
+  "label": "JPEG Q=30",
+  "parameters": {
+    "quality": 30
+  },
+  "condition": "jpeg_q30",
+  "selected_trial": "271810ebcb1c",
+  "best_parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
+  "evaluation_id": "d0f2a41735b9",
+  "elapsed_seconds": 118.9
+}

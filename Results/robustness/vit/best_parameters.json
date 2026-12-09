@@ -1,0 +1,19 @@
+{
+  "model_name": "vit",
+  "parameters": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "patience": 3,
+    "epsilon": 0.001
+  },
+  "validation_loss": 0.8048557791609728,
+  "validation_accuracy": 0.6707915273132664,
+  "best_epoch": 20,
+  "trial_id": "271810ebcb1c",
+  "checkpoint": "Results/classification/vit/trials/271810ebcb1c/best_weights.pt",
+  "completed_trials": 36,
+  "planned_trials": 36,
+  "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
+  "source_experiment": "classification",
+  "source_best_parameters": "Results/classification/vit/best_parameters.json"
+}
