@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "model_name": "vit",
+  "trial_id": "05f22f86b586",
+  "task": "binary",
+  "held_out_generator": "wukong",
+  "checkpoint_hash": "1a7ccbe145e1590f847337d3ae3a81078e9769cfabe3cec91f0d894fb4cbe7b3",
+  "model_source_hash": "6e3360d1ccf4689b47ff76fa13e627c375fca9e988310afbc82332960fddc29c",
+  "pipeline_hash": "a22e25c4a8531b5edff146f4cdfe617bbf22185fb0cf3784eed573ff3f78b29f",
+  "input_size": 224,
+  "class_names": [
+    "Real",
+    "AI"
+  ],
+  "test_rows_hash": "d97bb8f59d43521bf18830510024318b48e1c148e75bbac2108cbdab8b24806e",
+  "test_transform": "Compose(\n    Resize(size=224, interpolation=bilinear, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+  "evaluation_code_hash": "66be1e1fcc23edd31564c3911b4b065ad4e312892fa9822a80f3f9aef267e712"
+}

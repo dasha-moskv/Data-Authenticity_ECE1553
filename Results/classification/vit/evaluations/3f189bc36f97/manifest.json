@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_name": "vit",
+  "trial_id": "271810ebcb1c",
+  "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
+  "model_source_hash": "6e3360d1ccf4689b47ff76fa13e627c375fca9e988310afbc82332960fddc29c",
+  "pipeline_hash": "a22e25c4a8531b5edff146f4cdfe617bbf22185fb0cf3784eed573ff3f78b29f",
+  "input_size": 224,
+  "class_names": [
+    "Real",
+    "ADM",
+    "BigGAN",
+    "Midjorney",
+    "VQDM",
+    "glide",
+    "stable_diffusion_v_1_4",
+    "stable_diffusion_v_1_5",
+    "wukong"
+  ],
+  "test_rows_hash": "d97bb8f59d43521bf18830510024318b48e1c148e75bbac2108cbdab8b24806e",
+  "test_transform": "Compose(\n    Resize(size=224, interpolation=bilinear, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+  "evaluation_code_hash": "ffc44bcbe73d8f953d6544f5ae90f2698db87681722b45274c2d0d63b917e6dd"
+}

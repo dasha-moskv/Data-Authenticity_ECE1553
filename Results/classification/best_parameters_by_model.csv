@@ -1,2 +1,3 @@
 model,batch_size,learning_rate,patience,epsilon,validation_loss,validation_accuracy,best_epoch,trial_id
 basic_cnn,32,0.001,6,0.0005,0.48827957902797514,0.796432552954292,20,4bc86b72ebfb
+vit,32,0.0003,3,0.001,0.8048557791609728,0.6707915273132664,20,271810ebcb1c
