@@ -1,0 +1,25 @@
+{
+  "model_name": "vit",
+  "learning_rate": 0.0003,
+  "val_loss": 0.3397629487514496,
+  "val_accuracy": 0.848,
+  "best_epoch": 8,
+  "epochs_run": 18,
+  "minutes": 7.6905158996582035,
+  "run_dir": "Results\\debiased\\original\\vit\\lr_0.0003",
+  "config": {
+    "model_name": "vit",
+    "learning_rate": 0.0003,
+    "pipeline": "original",
+    "train_generators": [
+      "stable_diffusion_v_1_4"
+    ],
+    "max_train_per_group": null,
+    "batch_size": 64,
+    "num_epochs": 50,
+    "patience": 10,
+    "epsilon": 0.001,
+    "seed": 0,
+    "code_hash": "6c5fc0d163e1"
+  }
+}

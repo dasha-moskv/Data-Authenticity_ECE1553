@@ -1,0 +1,11 @@
+model,pipeline,modification,accuracy,ai_recall,real_recall
+basic_cnn,original,Clean,0.645375,0.4195,0.87125
+basic_cnn,original,JPEG Q=70,0.644875,0.409875,0.879875
+basic_cnn,original,JPEG Q=30,0.6435,0.4075,0.8795
+basic_cnn,original,Resize 0.5x,0.641375,0.393875,0.888875
+basic_cnn,original,Noise sigma=15,0.644625,0.383875,0.905375
+vit,original,Clean,0.6393125,0.399875,0.87875
+vit,original,JPEG Q=70,0.6393125,0.397875,0.88075
+vit,original,JPEG Q=30,0.6400625,0.399,0.881125
+vit,original,Resize 0.5x,0.6398125,0.373375,0.90625
+vit,original,Noise sigma=15,0.638875,0.38625,0.8915

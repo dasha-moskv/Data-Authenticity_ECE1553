@@ -1,0 +1,23 @@
+model,pipeline,generator,accuracy,ai_recall,real_recall
+basic_cnn,original,ADM,0.4885,0.097,0.88
+basic_cnn,original,BigGAN,0.4715,0.079,0.864
+basic_cnn,original,Midjorney,0.5285,0.189,0.868
+basic_cnn,original,VQDM,0.5005,0.122,0.879
+basic_cnn,original,glide,0.508,0.156,0.86
+basic_cnn,original,stable_diffusion_v_1_4,0.883,0.902,0.864
+basic_cnn,original,stable_diffusion_v_1_5,0.892,0.905,0.879
+basic_cnn,original,wukong,0.891,0.906,0.876
+basic_cnn,original,seen (mean),0.883,0.902,0.864
+basic_cnn,original,unseen (mean),0.6114285714285714,0.3505714285714286,0.8722857142857143
+basic_cnn,original,all,0.645375,0.4195,0.87125
+vit,original,ADM,0.484,0.104,0.864
+vit,original,BigGAN,0.4755,0.087,0.864
+vit,original,Midjorney,0.5085,0.143,0.874
+vit,original,VQDM,0.506,0.124,0.888
+vit,original,glide,0.5175,0.153,0.882
+vit,original,stable_diffusion_v_1_4,0.884,0.868,0.9
+vit,original,stable_diffusion_v_1_5,0.8635,0.852,0.875
+vit,original,wukong,0.8755,0.868,0.883
+vit,original,seen (mean),0.884,0.868,0.9
+vit,original,unseen (mean),0.6043571428571428,0.333,0.8757142857142857
+vit,original,all,0.6393125,0.399875,0.87875

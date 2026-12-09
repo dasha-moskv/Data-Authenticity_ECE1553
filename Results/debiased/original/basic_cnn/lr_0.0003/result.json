@@ -1,0 +1,25 @@
+{
+  "model_name": "basic_cnn",
+  "learning_rate": 0.0003,
+  "val_loss": 0.28201664733886717,
+  "val_accuracy": 0.8865,
+  "best_epoch": 19,
+  "epochs_run": 20,
+  "minutes": 8.378149036566416,
+  "run_dir": "Results\\debiased\\original\\basic_cnn\\lr_0.0003",
+  "config": {
+    "model_name": "basic_cnn",
+    "learning_rate": 0.0003,
+    "pipeline": "original",
+    "train_generators": [
+      "stable_diffusion_v_1_4"
+    ],
+    "max_train_per_group": null,
+    "batch_size": 64,
+    "num_epochs": 20,
+    "patience": 6,
+    "epsilon": 0.001,
+    "seed": 0,
+    "code_hash": "6c5fc0d163e1"
+  }
+}
