@@ -1,6 +1,6 @@
 # Cross-Generator Generalization Hyperparameter Sweep
 
-Validation results for binary image classification with a holdout set. Each row shows one parameter combination from [sweep_results.csv](basic_cnn/sweep_results.csv).
+Validation results for binary image classification with a holdout set. Each row shows one parameter combination from the model's sweep results: [basic_cnn](basic_cnn/sweep_results.csv) and [ViT](vit/sweep_results.csv). Bold rows mark the selected best configuration for each model; some configurations have tied results.
 
 ## Table 1: basic_cnn with Wukong Held Out
 | Batch size | Learning rate | Patience | Epsilon | Validation loss | Validation accuracy |
@@ -41,3 +41,44 @@ Validation results for binary image classification with a holdout set. Each row 
 | 64 | 0.0001 | 6 | 0.0001 | 0.2871 | 88.08% |
 | 64 | 0.0001 | 6 | 0.0005 | 0.2871 | 88.08% |
 | 64 | 0.0001 | 6 | 0.001 | 0.2871 | 88.08% |
+
+## Table 2: ViT with Wukong Held Out
+
+| Batch size | Learning rate | Patience | Epsilon | Validation loss | Validation accuracy |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 32 | 0.001 | 3 | 0.0001 | 0.6187 | 64.84% |
+| 32 | 0.001 | 3 | 0.0005 | 0.6187 | 64.84% |
+| 32 | 0.001 | 3 | 0.001 | 0.6187 | 64.84% |
+| 32 | 0.001 | 6 | 0.0001 | 0.6187 | 64.84% |
+| 32 | 0.001 | 6 | 0.0005 | 0.6187 | 64.84% |
+| 32 | 0.001 | 6 | 0.001 | 0.6187 | 64.84% |
+| 32 | 0.0005 | 3 | 0.0001 | 0.3775 | 82.81% |
+| 32 | 0.0005 | 3 | 0.0005 | 0.3775 | 82.81% |
+| 32 | 0.0005 | 3 | 0.001 | 0.3775 | 82.81% |
+| 32 | 0.0005 | 6 | 0.0001 | 0.3775 | 82.81% |
+| 32 | 0.0005 | 6 | 0.0005 | 0.3775 | 82.81% |
+| 32 | 0.0005 | 6 | 0.001 | 0.3775 | 82.81% |
+| 32 | 0.0003 | 3 | 0.0001 | 0.3800 | 82.83% |
+| 32 | 0.0003 | 3 | 0.0005 | 0.3800 | 82.83% |
+| 32 | 0.0003 | 3 | 0.001 | 0.3800 | 82.83% |
+| 32 | 0.0003 | 6 | 0.0001 | 0.3800 | 82.83% |
+| 32 | 0.0003 | 6 | 0.0005 | 0.3800 | 82.83% |
+| 32 | 0.0003 | 6 | 0.001 | 0.3800 | 82.83% |
+| 64 | 0.001 | 3 | 0.0001 | 0.6092 | 64.67% |
+| 64 | 0.001 | 3 | 0.0005 | 0.6092 | 64.67% |
+| 64 | 0.001 | 3 | 0.001 | 0.6092 | 64.67% |
+| 64 | 0.001 | 6 | 0.0001 | 0.4713 | 76.74% |
+| 64 | 0.001 | 6 | 0.0005 | 0.4713 | 76.74% |
+| 64 | 0.001 | 6 | 0.001 | 0.4713 | 76.74% |
+| 64 | 0.0005 | 3 | 0.0001 | 0.3822 | 82.37% |
+| 64 | 0.0005 | 3 | 0.0005 | 0.3822 | 82.37% |
+| 64 | 0.0005 | 3 | 0.001 | 0.3822 | 82.37% |
+| 64 | 0.0005 | 6 | 0.0001 | 0.3822 | 82.37% |
+| 64 | 0.0005 | 6 | 0.0005 | 0.3822 | 82.37% |
+| 64 | 0.0005 | 6 | 0.001 | 0.3822 | 82.37% |
+| 64 | 0.0003 | 3 | 0.0001 | 0.3707 | 83.53% |
+| 64 | 0.0003 | 3 | 0.0005 | 0.3707 | 83.53% |
+| **64** | **0.0003** | **3** | **0.001** | **0.3707** | **83.53%** |
+| 64 | 0.0003 | 6 | 0.0001 | 0.3707 | 83.53% |
+| 64 | 0.0003 | 6 | 0.0005 | 0.3707 | 83.53% |
+| 64 | 0.0003 | 6 | 0.001 | 0.3707 | 83.53% |
