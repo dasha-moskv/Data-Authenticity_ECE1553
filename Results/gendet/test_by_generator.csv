@@ -1,0 +1,56 @@
+model,pipeline,generator,accuracy,ai_recall,real_recall,auc
+teacher (supervised),debiased,ADM,0.519,0.097,0.941,0.565745
+teacher (supervised),debiased,BigGAN,0.5135,0.104,0.923,0.565415
+teacher (supervised),debiased,Midjorney,0.7855,0.63,0.941,0.899679
+teacher (supervised),debiased,VQDM,0.575,0.184,0.966,0.690603
+teacher (supervised),debiased,glide,0.6225,0.311,0.934,0.739164
+teacher (supervised),debiased,stable_diffusion_v_1_4,0.929,0.924,0.934,0.982462
+teacher (supervised),debiased,stable_diffusion_v_1_5,0.8745,0.813,0.936,0.94814
+teacher (supervised),debiased,wukong,0.862,0.788,0.936,0.948007
+teacher (supervised),debiased,seen (mean),0.929,0.924,0.934,0.982462
+teacher (supervised),debiased,unseen (mean),0.6788571428571428,0.41814285714285715,0.9395714285714286,0.7651199387755102
+teacher (supervised),debiased,all,0.710125,0.481375,0.938875,0.792292859375
+gendet: score,debiased,ADM,0.5355,0.176,0.895,0.576623
+gendet: score,debiased,BigGAN,0.5315,0.202,0.861,0.563988
+gendet: score,debiased,Midjorney,0.8035,0.715,0.892,0.876587
+gendet: score,debiased,VQDM,0.608,0.296,0.92,0.712351
+gendet: score,debiased,glide,0.644,0.402,0.886,0.670653
+gendet: score,debiased,stable_diffusion_v_1_4,0.906,0.935,0.877,0.961875
+gendet: score,debiased,stable_diffusion_v_1_5,0.857,0.833,0.881,0.920821
+gendet: score,debiased,wukong,0.8735,0.867,0.88,0.938497
+gendet: score,debiased,seen (mean),0.906,0.935,0.877,0.961875
+gendet: score,debiased,unseen (mean),0.6932857142857143,0.4987142857142857,0.8878571428571429,0.7487256938775511
+gendet: score,debiased,all,0.719875,0.55325,0.8865,0.775428859375
+gendet: classifier,debiased,ADM,0.5255,0.111,0.94,0.572597
+gendet: classifier,debiased,BigGAN,0.516,0.121,0.911,0.574922
+gendet: classifier,debiased,Midjorney,0.788,0.641,0.935,0.891725
+gendet: classifier,debiased,VQDM,0.58,0.208,0.952,0.746608
+gendet: classifier,debiased,glide,0.623,0.315,0.931,0.685329
+gendet: classifier,debiased,stable_diffusion_v_1_4,0.916,0.906,0.926,0.964598
+gendet: classifier,debiased,stable_diffusion_v_1_5,0.854,0.785,0.923,0.926452
+gendet: classifier,debiased,wukong,0.8675,0.808,0.927,0.938791
+gendet: classifier,debiased,seen (mean),0.916,0.906,0.926,0.964598
+gendet: classifier,debiased,unseen (mean),0.6791428571428572,0.427,0.9312857142857143,0.7595178775510204
+gendet: classifier,debiased,all,0.70875,0.486875,0.930625,0.785316484375
+gendet_no_aug: score,debiased,ADM,0.538,0.2,0.876,0.569397
+gendet_no_aug: score,debiased,BigGAN,0.5225,0.203,0.842,0.559528
+gendet_no_aug: score,debiased,Midjorney,0.8065,0.745,0.868,0.883498
+gendet_no_aug: score,debiased,VQDM,0.6245,0.336,0.913,0.719593
+gendet_no_aug: score,debiased,glide,0.6465,0.423,0.87,0.682206
+gendet_no_aug: score,debiased,stable_diffusion_v_1_4,0.9115,0.965,0.858,0.97022
+gendet_no_aug: score,debiased,stable_diffusion_v_1_5,0.8685,0.876,0.861,0.937556
+gendet_no_aug: score,debiased,wukong,0.8745,0.893,0.856,0.945108
+gendet_no_aug: score,debiased,seen (mean),0.9115,0.965,0.858,0.97022
+gendet_no_aug: score,debiased,unseen (mean),0.6972857142857143,0.5251428571428571,0.8694285714285714,0.7535419591836735
+gendet_no_aug: score,debiased,all,0.7240625,0.580125,0.868,0.78052371875
+gendet_no_aug: classifier,debiased,ADM,0.5265,0.117,0.936,0.575199
+gendet_no_aug: classifier,debiased,BigGAN,0.515,0.125,0.905,0.570178
+gendet_no_aug: classifier,debiased,Midjorney,0.7875,0.641,0.934,0.895736
+gendet_no_aug: classifier,debiased,VQDM,0.5865,0.22,0.953,0.752063
+gendet_no_aug: classifier,debiased,glide,0.626,0.329,0.923,0.699001
+gendet_no_aug: classifier,debiased,stable_diffusion_v_1_4,0.923,0.924,0.922,0.967023
+gendet_no_aug: classifier,debiased,stable_diffusion_v_1_5,0.863,0.807,0.919,0.93511
+gendet_no_aug: classifier,debiased,wukong,0.8695,0.818,0.921,0.941574
+gendet_no_aug: classifier,debiased,seen (mean),0.923,0.924,0.922,0.967023
+gendet_no_aug: classifier,debiased,unseen (mean),0.682,0.4367142857142857,0.9272857142857143,0.7642029591836734
+gendet_no_aug: classifier,debiased,all,0.712125,0.497625,0.926625,0.7896715625

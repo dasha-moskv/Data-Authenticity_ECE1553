@@ -1,0 +1,7 @@
+{
+  "teacher (supervised)": 0.0,
+  "gendet: score": 0.14758144319057465,
+  "gendet: classifier": 0.0,
+  "gendet_no_aug: score": 0.17321479320526123,
+  "gendet_no_aug: classifier": 0.0
+}

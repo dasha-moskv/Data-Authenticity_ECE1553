@@ -1,0 +1,26 @@
+model,pipeline,modification,accuracy,ai_recall,real_recall,auc
+teacher (supervised),debiased,Clean,0.710125,0.481375,0.938875,0.792292859375
+gendet: score,debiased,Clean,0.719875,0.55325,0.8865,0.775428859375
+gendet: classifier,debiased,Clean,0.70875,0.486875,0.930625,0.785316484375
+gendet_no_aug: score,debiased,Clean,0.7240625,0.580125,0.868,0.78052371875
+gendet_no_aug: classifier,debiased,Clean,0.712125,0.497625,0.926625,0.7896715625
+teacher (supervised),debiased,JPEG Q=70,0.703875,0.463,0.94475,0.777444078125
+gendet: score,debiased,JPEG Q=70,0.71275,0.519,0.9065,0.7621466875
+gendet: classifier,debiased,JPEG Q=70,0.701625,0.4585,0.94475,0.774676953125
+gendet_no_aug: score,debiased,JPEG Q=70,0.721125,0.547875,0.894375,0.769273234375
+gendet_no_aug: classifier,debiased,JPEG Q=70,0.704375,0.466,0.94275,0.779108234375
+teacher (supervised),debiased,JPEG Q=30,0.6883125,0.421125,0.9555,0.770169359375
+gendet: score,debiased,JPEG Q=30,0.700625,0.478875,0.922375,0.752033921875
+gendet: classifier,debiased,JPEG Q=30,0.6848125,0.4165,0.953125,0.767084390625
+gendet_no_aug: score,debiased,JPEG Q=30,0.7086875,0.50775,0.909625,0.75949296875
+gendet_no_aug: classifier,debiased,JPEG Q=30,0.6894375,0.42775,0.951125,0.77195128125
+teacher (supervised),debiased,Resize 0.5x,0.69725,0.497875,0.896625,0.75204759375
+gendet: score,debiased,Resize 0.5x,0.7051875,0.550625,0.85975,0.756732984375
+gendet: classifier,debiased,Resize 0.5x,0.6988125,0.494125,0.9035,0.76021334375
+gendet_no_aug: score,debiased,Resize 0.5x,0.707875,0.571875,0.843875,0.75838028125
+gendet_no_aug: classifier,debiased,Resize 0.5x,0.7020625,0.50475,0.899375,0.759394203125
+teacher (supervised),debiased,Noise sigma=15,0.647375,0.328375,0.966375,0.75498734375
+gendet: score,debiased,Noise sigma=15,0.6844375,0.46475,0.904125,0.742165859375
+gendet: classifier,debiased,Noise sigma=15,0.6575,0.360875,0.954125,0.755882140625
+gendet_no_aug: score,debiased,Noise sigma=15,0.6895,0.48375,0.89525,0.744415515625
+gendet_no_aug: classifier,debiased,Noise sigma=15,0.661625,0.37425,0.949,0.7600575625
