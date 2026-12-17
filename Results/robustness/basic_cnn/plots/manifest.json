@@ -53,7 +53,7 @@
     }
   },
   "worst_condition": "resize_0.25",
-  "plot_code_hash": "6ff4362d6990c7bf72bb43a3ef72396389366e08b39e13337b468a0b20b7ed1f",
+  "plot_code_hash": "9cdbd42c5333589a13c9dc148ecbf3788f0bd769c17516d2762b4862069561ff",
   "files": [
     "degradation_curves_9class.png",
     "degradation_curves_binary.png",

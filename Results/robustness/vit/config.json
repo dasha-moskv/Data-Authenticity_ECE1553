@@ -38,7 +38,7 @@
   "input_size": 224,
   "seed": 0,
   "pipeline_hash": "c65b2b6344fa09b91393f31ad3b8cb7ed2fa54c00215f77dff25e50faaecc1c6",
-  "evaluation_code_hash": "06ed9f9b7a42ee3ae7da0bbcde3b92aed6a479a084dd413bfdfd7924b20c7d37",
+  "evaluation_code_hash": "292d92b5ba47afe12086c5d5791eaefd80019e190590696897484e7c6f0ebe7d",
   "num_workers": 8,
   "prefetch_factor": 4,
   "cpu_threads": 1,

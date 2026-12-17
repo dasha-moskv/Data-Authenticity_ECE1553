@@ -102,8 +102,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "ac9780bebd21",
-        "elapsed_seconds": 30.1
+        "evaluation_id": "29943bf5f8bd",
+        "elapsed_seconds": 29.4
       },
       "jpeg_q90": {
         "num_images": 16000,
@@ -163,8 +163,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "2be05fd0dea0",
-        "elapsed_seconds": 34.2
+        "evaluation_id": "5eab093930bf",
+        "elapsed_seconds": 31.4
       },
       "jpeg_q70": {
         "num_images": 16000,
@@ -224,8 +224,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "166ff5d2f6bf",
-        "elapsed_seconds": 34.1
+        "evaluation_id": "a3779a6fdb29",
+        "elapsed_seconds": 31.1
       },
       "jpeg_q50": {
         "num_images": 16000,
@@ -285,8 +285,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "d6e501e9911b",
-        "elapsed_seconds": 33.7
+        "evaluation_id": "32bf22dd01f3",
+        "elapsed_seconds": 31.2
       },
       "jpeg_q30": {
         "num_images": 16000,
@@ -346,8 +346,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "fc85b6bd8dd7",
-        "elapsed_seconds": 33.7
+        "evaluation_id": "a7da1a21ec31",
+        "elapsed_seconds": 30.6
       },
       "resize_0.75": {
         "num_images": 16000,
@@ -407,8 +407,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "56abee733dc4",
-        "elapsed_seconds": 37.4
+        "evaluation_id": "ae40cd40dea0",
+        "elapsed_seconds": 32.8
       },
       "resize_0.5": {
         "num_images": 16000,
@@ -468,8 +468,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "ca234d659fd7",
-        "elapsed_seconds": 33.9
+        "evaluation_id": "2bb84df088c9",
+        "elapsed_seconds": 31.8
       },
       "resize_0.25": {
         "num_images": 16000,
@@ -529,8 +529,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "a9299432ff75",
-        "elapsed_seconds": 31.7
+        "evaluation_id": "e886e9c30423",
+        "elapsed_seconds": 30.7
       },
       "noise_s5": {
         "num_images": 16000,
@@ -591,8 +591,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "2932f2a992bf",
-        "elapsed_seconds": 57.5
+        "evaluation_id": "c82944560678",
+        "elapsed_seconds": 57.3
       },
       "noise_s15": {
         "num_images": 16000,
@@ -653,8 +653,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "fd5d9b6f9128",
-        "elapsed_seconds": 57.7
+        "evaluation_id": "86e7a43e1c0c",
+        "elapsed_seconds": 55.8
       },
       "noise_s30": {
         "num_images": 16000,
@@ -715,8 +715,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "ba9b549f828a",
-        "elapsed_seconds": 57.3
+        "evaluation_id": "210060a9b498",
+        "elapsed_seconds": 55.5
       },
       "combined": {
         "num_images": 16000,
@@ -779,8 +779,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "8162888b2d36",
-        "elapsed_seconds": 65.4
+        "evaluation_id": "4860758e6bcb",
+        "elapsed_seconds": 61.6
       }
     },
     "val": {
@@ -840,8 +840,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "a430da73c608",
-        "elapsed_seconds": 28.5
+        "evaluation_id": "b104058b6082",
+        "elapsed_seconds": 28.2
       },
       "jpeg_q90": {
         "num_images": 16000,
@@ -901,8 +901,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "c8e125b21f88",
-        "elapsed_seconds": 32.8
+        "evaluation_id": "f58cc3221248",
+        "elapsed_seconds": 30.3
       },
       "jpeg_q70": {
         "num_images": 16000,
@@ -962,8 +962,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "28f00a6400b0",
-        "elapsed_seconds": 31.8
+        "evaluation_id": "92a534c6cd67",
+        "elapsed_seconds": 30.1
       },
       "jpeg_q50": {
         "num_images": 16000,
@@ -1023,8 +1023,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "47fee786f9cc",
-        "elapsed_seconds": 31.9
+        "evaluation_id": "85597a293dbb",
+        "elapsed_seconds": 30.3
       },
       "jpeg_q30": {
         "num_images": 16000,
@@ -1084,8 +1084,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "a243b94467ac",
-        "elapsed_seconds": 31.3
+        "evaluation_id": "6ee6a6ab2595",
+        "elapsed_seconds": 30.0
       },
       "resize_0.75": {
         "num_images": 16000,
@@ -1145,8 +1145,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "f1bf92a8c165",
-        "elapsed_seconds": 33.6
+        "evaluation_id": "8fc279540bdf",
+        "elapsed_seconds": 31.5
       },
       "resize_0.5": {
         "num_images": 16000,
@@ -1206,8 +1206,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "9974403e3e34",
-        "elapsed_seconds": 32.7
+        "evaluation_id": "fb5b25d9e0da",
+        "elapsed_seconds": 31.9
       },
       "resize_0.25": {
         "num_images": 16000,
@@ -1267,8 +1267,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "0fb07b5e4566",
-        "elapsed_seconds": 31.3
+        "evaluation_id": "953bb790e035",
+        "elapsed_seconds": 31.2
       },
       "noise_s5": {
         "num_images": 16000,
@@ -1329,8 +1329,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "f972f1ed2df4",
-        "elapsed_seconds": 57.8
+        "evaluation_id": "c582772ec904",
+        "elapsed_seconds": 55.6
       },
       "noise_s15": {
         "num_images": 16000,
@@ -1391,8 +1391,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "5dc880608456",
-        "elapsed_seconds": 58.5
+        "evaluation_id": "a02d796e0664",
+        "elapsed_seconds": 55.0
       },
       "noise_s30": {
         "num_images": 16000,
@@ -1453,8 +1453,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "cc1562f52fc3",
-        "elapsed_seconds": 57.5
+        "evaluation_id": "07d3f8081949",
+        "elapsed_seconds": 54.2
       },
       "combined": {
         "num_images": 16000,
@@ -1517,8 +1517,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "c0c1713cc7f3",
-        "elapsed_seconds": 64.6
+        "evaluation_id": "87faf2401707",
+        "elapsed_seconds": 60.6
       }
     },
     "train": {
@@ -1578,8 +1578,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "fdc4e3630526",
-        "elapsed_seconds": 97.0
+        "evaluation_id": "111c347bde22",
+        "elapsed_seconds": 96.6
       },
       "jpeg_q90": {
         "num_images": 128000,
@@ -1639,8 +1639,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "db22b3b77028",
-        "elapsed_seconds": 124.1
+        "evaluation_id": "593d50c1c4dd",
+        "elapsed_seconds": 119.5
       },
       "jpeg_q70": {
         "num_images": 128000,
@@ -1700,8 +1700,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "7fafd268652a",
-        "elapsed_seconds": 120.7
+        "evaluation_id": "f5a5b7885d50",
+        "elapsed_seconds": 113.7
       },
       "jpeg_q50": {
         "num_images": 128000,
@@ -1761,8 +1761,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "f46e653e3d1a",
-        "elapsed_seconds": 120.4
+        "evaluation_id": "29a6be19f639",
+        "elapsed_seconds": 112.2
       },
       "jpeg_q30": {
         "num_images": 128000,
@@ -1822,8 +1822,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "d0f2a41735b9",
-        "elapsed_seconds": 118.9
+        "evaluation_id": "504595f6730f",
+        "elapsed_seconds": 111.3
       },
       "resize_0.75": {
         "num_images": 128000,
@@ -1883,8 +1883,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "a9ad7b6d7a63",
-        "elapsed_seconds": 134.1
+        "evaluation_id": "7c48d873ae39",
+        "elapsed_seconds": 126.2
       },
       "resize_0.5": {
         "num_images": 128000,
@@ -1944,8 +1944,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "2b350815a648",
-        "elapsed_seconds": 127.1
+        "evaluation_id": "7e89bdaacb60",
+        "elapsed_seconds": 118.6
       },
       "resize_0.25": {
         "num_images": 128000,
@@ -2005,8 +2005,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "166e7c4224c5",
-        "elapsed_seconds": 119.5
+        "evaluation_id": "b27459bbf691",
+        "elapsed_seconds": 112.1
       },
       "noise_s5": {
         "num_images": 128000,
@@ -2067,8 +2067,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "d05ff3ff46c9",
-        "elapsed_seconds": 323.2
+        "evaluation_id": "b0d5bab46e49",
+        "elapsed_seconds": 301.6
       },
       "noise_s15": {
         "num_images": 128000,
@@ -2129,8 +2129,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "ea014c88fcb4",
-        "elapsed_seconds": 341.2
+        "evaluation_id": "f3c5c3139284",
+        "elapsed_seconds": 303.7
       },
       "noise_s30": {
         "num_images": 128000,
@@ -2191,8 +2191,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "7838f6e69ad1",
-        "elapsed_seconds": 335.8
+        "evaluation_id": "d57b56cb11ac",
+        "elapsed_seconds": 306.8
       },
       "combined": {
         "num_images": 128000,
@@ -2255,8 +2255,8 @@
           "wukong"
         ],
         "checkpoint_hash": "2bac29129ec12eaf57b98a720045f50fa50e8b9af95181bb0d10f044f5d1532b",
-        "evaluation_id": "22912c906606",
-        "elapsed_seconds": 389.1
+        "evaluation_id": "d94edfdfe741",
+        "elapsed_seconds": 365.3
       }
     }
   }
